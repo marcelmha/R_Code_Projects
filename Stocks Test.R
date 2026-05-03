@@ -1,0 +1,12 @@
+install.packages("dplyr")
+install.packages("rb3")
+install.packages("quantmod")
+install.packages("xts")
+install.packages("tidyquant")
+
+library(dplyr)
+library(rbmfbovespa)
+library(xts)
+library(quantmod)
+library(tidyquant)
+library(ggplot2)
